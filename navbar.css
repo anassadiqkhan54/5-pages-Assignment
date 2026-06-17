@@ -1,0 +1,225 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+   background-color: #111;
+   padding: 15px 15px; 
+   border: 0.2px solid #ff9800;
+   border-radius: 10px;
+   margin-left: 6px;
+   margin-right: 6px;
+   margin-top: 6px;
+   box-shadow:10px #ff9800;
+}
+
+.logo{
+    display: inline-block;
+    width: 20%;
+    text-align: left;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    vertical-align: middle;
+}
+
+.logo:hover{
+    color: #fd1505;
+}
+
+.menu{
+    display: inline-block;
+    width: 50%;
+    vertical-align: middle;
+}
+
+.menu ul{
+  list-style: none;
+}
+
+h1{
+
+    font-size: 40px;
+    font-style: italic;
+    color: #fd1505;
+    text-decoration: underline;
+}
+
+.menu ul li{
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.menu ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 0px 12px;
+}
+
+.menu ul li a:hover{
+    color: red;
+    text-shadow: greenyellow;
+    
+}
+
+
+.search{
+    display: inline-block;
+    width: 25%;
+    text-align: right;
+    vertical-align: middle;
+}
+
+.search input{
+    padding: 10px;
+    width: 180px;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+    border: none;
+}
+
+.search button{
+    padding: 10px 15px;
+    border: none;
+    background-color: #ff9800;
+    margin-left: -20px;
+    color: #fff;
+    border-radius: 0 20px 20px 0;
+    
+}
+
+
+.ecom-card{
+  background-color: rgb(143, 203, 255);
+  width: 200px;
+  height: 270px;
+  border: 2px solid red;
+  text-align: center;
+  padding: 10px;
+  margin: 5px;
+  margin-right: 20px;
+  padding-top: 13px;
+  display: inline-block;
+  margin-top: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  margin-right: 20px;
+  box-decoration-break: none;
+}
+
+.ecom-card:hover{
+  box-shadow: 1px 1px 10px grey;
+}
+
+.ecom-card img{
+  height: 110px;
+  width: 110px;
+  border-radius: 60%;
+}
+
+.content-form
+{
+    width: 500px;
+    margin: 3em auto;
+    text-align: center;
+    flex-wrap: wrap;
+    padding: 50px 0;
+}
+
+.content-form h1
+{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.content-form input, textarea
+{
+    font-size: 15px;
+    width: 100%;
+    padding: 1em;
+    margin-bottom: 20px;
+    outline: 0;
+    border: .5px solid orangered;
+}
+ */
+
+.send-btn{
+    padding: 17px;
+    background: orangered;
+    border: 10;
+    outline: 0;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.5s ease;
+    cursor: pointer;
+
+}
+
+.send-btn:hover
+{
+    transform: scale(1.1);
+    color: black;
+}
+
+
+.footer
+{
+    width: 100%;
+    padding: 30px;
+    background: rgb(0,0,0,0.9);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+
+.footer ul{
+    width: 60%;
+}
+.footer .social-link{
+    width: 8%;
+}
+
+
+.social-link .fa
+{
+    color: rgb(242, 70, 70);
+    font-size: 25px;
+    margin-right: 10px;
+}
+
+.list li
+{
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+}
+
+.list li a
+{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.list li a:hover,
+.list li a.active
+{
+    color: orangered;
+    border-bottom: 3px solid orangered;
+
+}
+
+.copyright
+{
+    color: rgb(247, 15, 15);
+    font-size: 15px;
+    font-weight: bold;
+}
